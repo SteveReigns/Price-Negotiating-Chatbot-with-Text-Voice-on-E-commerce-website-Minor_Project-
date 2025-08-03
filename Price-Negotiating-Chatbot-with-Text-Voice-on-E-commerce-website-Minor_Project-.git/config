@@ -1,0 +1,10 @@
+[core]
+	repositoryformatversion = 0
+	filemode = false
+	bare = true
+	symlinks = false
+	ignorecase = true
+[remote "origin"]
+	url = https://github.com/SteveReigns/Price-Negotiating-Chatbot-with-Text-Voice-on-E-commerce-website-Minor_Project-.git
+	fetch = +refs/*:refs/*
+	mirror = true
